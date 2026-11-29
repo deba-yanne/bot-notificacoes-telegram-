@@ -1,0 +1,14 @@
+{
+  "grupo_geral_id": -1000000000000,
+  "topico_atualizacoes_id": 1,
+  "tempo_agrupamento_segundos": 180,
+  "limite_horas_post_antigo": 12,
+  "mapa_obras": {
+    "-1000000000001": {
+      "nome": "Exemplo de Série 01",
+      "link_telegram": "https://t.me/exemplo_canal_1",
+      "link_site": "https://exemplo.org/serie-01/",
+      "imagem": "exemplo_01.jpg"
+    }
+  }
+}
